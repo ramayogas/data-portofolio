@@ -1,54 +1,63 @@
-# Data Portfolio – Yogas
+# Rama Yogaswara — Data Portfolio
 
-Welcome to my data portfolio. This repository showcases my projects in Data Analysis, SQL, and Data Science.
+3+ years analyzing healthcare data and user behavior at one of East Kalimantan's largest public hospitals — conducting usability research, investigating data quality issues, and synthesizing operational findings into actionable insights.
 
----
+Background in UX research and UI/UX design across healthcare and education sectors, now building deeper data analysis skills to bridge user behavior and data-driven decision making.
 
-## 📊 Data Analyst Projects
+Currently focused on: **Excel · SQL · Python · Data storytelling**
 
-### 1. Hospital BI Dashboard
-
-End-to-end analysis of patient visits using SQL and Metabase.
-
-* Data modeling (fact & dimension)
-* SQL queries (CTE, aggregation)
-* Interactive dashboard
-
-👉 Insight:
-Patient visits show seasonal trends during Ramadan.
-
-🔗 View Project: [link]
+📍 Balikpapan, East Kalimantan &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/rama-yogaswara/) &nbsp;|&nbsp; 🌐 [Portfolio Website](https://ygs.framer.ai)
 
 ---
 
-### 2. Stroke Patient Analysis
+## Projects
 
-Exploratory analysis using Excel.
-
-👉 Insight:
-Key health factors correlate with stroke risk.
-
-🔗 View Project: [link]
-
----
-
-## 🧠 Data Science Projects
-
-### 3. Water Intake Analysis
-
-Python-based analysis of hydration patterns.
-
-🔗 View Project: [link]
+| Project | Tools | Domain | Focus |
+|---|---|---|---|
+| [Excel — Stroke Risk Analysis](https://github.com/ramayogas/excel-stroke-risk-analysis) | Excel, Pivot Table, Power Query | Healthcare | Patient risk profiling & dashboard |
+| [Excel — Retail Spending Analysis](https://github.com/ramayogas/excel-retail-spending-analysis) | Excel, Pivot Table, Charts | Retail / Consumer | Consumer behavior & spending trends |
+| [SQL — Hospital Workforce Data Cleaning](https://github.com/ramayogas/sql-hospital-workforce-data-cleaning) | SQL | Healthcare | Data standardization & quality |
+| [Python — Hydration Pattern Analysis](https://github.com/ramayogas/python-hydration-pattern-analysis) | Python, Pandas, Matplotlib | Health & Wellness | EDA & behavioral pattern analysis |
 
 ---
 
-## 🧩 SQL Projects
+## Skills
 
-### 4. Employee Name Standardization
+**Analytics & Tools**
+`Microsoft Excel` `SQL` `Python` `Pandas` `Matplotlib` `Power Query` `Pivot Table`
 
-SQL-based data cleaning for inconsistent employee names.
+**Research & Design**
+`UX Research` `User Interviews` `Usability Testing` `Qualitative Research` `Figma` `Wireframing`
 
-👉 Focus:
-String manipulation, data cleaning
+**Domains**
+`Healthcare` `Retail` `Education` `Hospital Information Systems` `EMR / HIS`
 
-🔗 View Project: [link]
+---
+
+## Background
+
+**Healthcare**
+- Analyzed 500+ user-reported cases to identify recurring usability issues and behavioral patterns across EMR & HIS systems
+- Wrote 50+ SQL queries to retrieve and validate operational data supporting issue investigation
+- Synthesized findings into structured insights to inform system improvements
+
+**Education**
+- Conducted UX research and competitive analysis for edtech products at Benih Belajar and Torche Education
+- Taught UI/UX design fundamentals as assistant lecturer at Institut Teknologi Kalimantan — developed curriculum, guided student projects, and provided design critique
+- Experience translating complex technical concepts into accessible learning material
+
+**Research**
+- Published research on UX and academic information systems (IEEE, 2021)
+- Bachelor thesis: *Analysis Effect of User Experience on Understanding Level of Students Using Academic Information System with Honeycomb Method*
+
+---
+
+## Certifications
+
+- 🏅 Bootcamp Data Analyst with Excel — DQLab (Aug 2025)
+- 🏅 Google UX Design Specialization — Google / Coursera (Jul 2024)
+- 🏅 UI/UX Design with Figma — BuildWithAngga (Jul 2022)
+
+---
+
+> This portfolio is actively growing. Next up: deeper Excel case studies, SQL analytical queries, and Python EDA projects.
