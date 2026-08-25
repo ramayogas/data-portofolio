@@ -18,7 +18,8 @@ Currently focused on: **Excel · SQL · Python · Data storytelling**
 | [Excel — Retail Spending Analysis](https://github.com/ramayogas/excel-retail-spending-analysis) | Excel, Pivot Table, Charts | Retail / Consumer | Consumer behavior & spending trends |
 | [SQL — Hospital Workforce Data Cleaning](https://github.com/ramayogas/sql-hospital-workforce-data-cleaning) | SQL | Healthcare | Data standardization & quality |
 | [Python — Hydration Pattern Analysis](https://github.com/ramayogas/python-hydration-pattern-analysis) | Python, Pandas, Matplotlib | Health & Wellness | EDA & behavioral pattern analysis |
-
+| [Laundry Transaction Analysis](https://github.com/ramayogas/laundry-transaction-analysis) | Python, Pandas, Matplotlib, Power BI | Laundry & Services |
+| [Ramadhan ER Patient Trend Analysis](https://github.com/ramayogas/ramadhan-er-patient-trend-analysis) | SQL, PostgresSQL, Power BI | Health & Wellness |
 ---
 
 ## Skills
